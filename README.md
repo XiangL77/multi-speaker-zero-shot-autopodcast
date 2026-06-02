@@ -6,6 +6,8 @@ Auto Podcast Generator is a lightweight podcast automation workflow built on top
 
 Please install and configure [index-tts/index-tts](https://github.com/index-tts/index-tts) before running the TTS generation step. This repository only contains the podcast automation layer, prompts, sample assets, examples, and tuning notebook. It does not include IndexTTS model checkpoints or API keys.
 
+Demo video: [Bilibili showcase](https://www.bilibili.com/video/BV1QauEz1ECc/?spm_id_from=333.1387.homepage.video_card.click&vd_source=6b02ebeffe71f7205a7cae882b385489)
+
 ## Execution Order
 
 ```text
@@ -160,6 +162,8 @@ This project is built on top of [index-tts/index-tts](https://github.com/index-t
 Auto Podcast Generator 是一个基于 [index-tts/index-tts](https://github.com/index-tts/index-tts) 搭建的轻量级自动播客生成项目。它可以把新闻文本转换成中文播客脚本，生成开场白，使用 IndexTTS 逐句合成语音，支持逐句微调，并导出用于发布的音频和视频文件。
 
 运行语音合成步骤前，请先安装并配置 [index-tts/index-tts](https://github.com/index-tts/index-tts) 1.5版本。本仓库只包含播客自动生成相关脚本、prompt、示例素材、示例文件和逐句微调 notebook，不包含 IndexTTS 模型权重或 API key。
+
+展示视频：[Bilibili showcase](https://www.bilibili.com/video/BV1QauEz1ECc/?spm_id_from=333.1387.homepage.video_card.click&vd_source=6b02ebeffe71f7205a7cae882b385489)
 
 ## 代码运行顺序
 
