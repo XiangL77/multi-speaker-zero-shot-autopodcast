@@ -1,0 +1,10 @@
+openai
+python-dotenv
+pydub
+librosa
+soundfile
+ipython
+
+# External system/project dependencies:
+# - FFmpeg must be installed and available on PATH.
+# - Install IndexTTS separately: https://github.com/index-tts/index-tts
